@@ -12,3 +12,7 @@ Die Adressraum-Layout-Randomisierung (ASLR) wird in den nativen C/C++-Bibliothek
 ## Code Signing und Verifizierung
 
 Android enthält Code-Signierungs- und Verifizierungsmechanismen für native Bibliotheken, die deren Integrität und Authentizität sicherstellen. Dies hilft, die Ausführung von manipuliertem oder bösartigem nativen Code zu verhindern.
+
+## Ergänzendes Bild zu dem Bild der Gesamtarchitektur
+
+![image](https://github.com/Smil3MoreGH/Mobile_Security_Projekt/assets/73059580/91f662e8-3c47-40b8-88f5-8c8ae5884c14)
