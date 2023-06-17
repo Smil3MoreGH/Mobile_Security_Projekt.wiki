@@ -2,7 +2,7 @@
 #### [Home](https://github.com/Smil3MoreGH/Mobile_Security_Projekt/wiki)
 #### [Projektvision]()
 #### [Einleitung](https://github.com/Smil3MoreGH/Mobile_Security_Projekt/wiki/Einleitung)
-### Anforderungen
+### Android Sicherheitsarchitektur
 #### [Randbedingungen]()
 #### [Kontext]()
 #### [Domäne]()
@@ -13,7 +13,7 @@
 - [UC04 Vitalfunktionen abnehmen lassen]()
 #### [Qualitätsanforderungen]()
 #### [Abläufe]()
-### Umsetzungskonzeption
+### iOS Sicherheitsarchitektur
 #### [Systembeschreibung]()
 - [Hardwarebeschreibung HW01]()
 - [Hardwarebeschreibung HW02]()
