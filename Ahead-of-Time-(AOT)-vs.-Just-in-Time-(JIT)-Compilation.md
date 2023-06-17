@@ -1,4 +1,4 @@
-# Dalvik
+# Dalvik / Just in Time (JIT) Compilation
 Dalvik, ist eine Android-Laufzeitumgebung, welche auf der JIT-Kompilierung basiert.
 JIT-Kompilierung bedeutet Just-In-Time-Kompilierung.
 Da die .dex-Datei den Bytecode enthält, muss sie in Maschinencode übersetzt werden, um ausgeführt werden zu können.
@@ -10,7 +10,7 @@ Dieser Vorgang wird jedes Mal wiederholt, wenn wir die Anwendung öffnen, was di
 
 Seit Android 5.0 (Lollipop) wurde die neue Android Runtime eingeführt: ART.
 
-# ART
+# ART / Ahead of Time (AOT)
 ART, die neueste Android Runtime, basiert auf der AOT-Kompilierung.
 AOT Kompilierung bedeutet Ahead of Time Kompilierung.
 
