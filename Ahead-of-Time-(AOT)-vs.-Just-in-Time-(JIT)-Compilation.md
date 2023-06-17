@@ -1,4 +1,12 @@
-# Dalvik / Just in Time (JIT) Compilation
+# Sicherheits Aspekt?
+
+Die AOT-Kompilierung (Ahead-of-Time) gilt als sicherer, da sie den Quellcode während des Erstellungsprozesses in Maschinencode umwandelt und die Just-in-Time-Kompilierung (JIT) zur Laufzeit überflüssig macht.
+Dies verringert die Angriffsfläche, da die dynamische Codegenerierung entfällt, was es Angreifern erschwert, Schwachstellen auszunutzen oder bösartigen Code einzuschleusen.
+Darüber hinaus ermöglicht die AOT-Kompilierung eine gründlichere statische Analyse und Optimierung, so dass Sicherheitsprobleme frühzeitig erkannt und verhindert werden können. Der kompilierte Code ist auch weniger anfällig für Reverse Engineering, was einen zusätzlichen Schutz für sensible Algorithmen oder geistiges Eigentum darstellt.
+
+# Hier eine kleine Erklärung zu JIT / AOT:
+
+## Dalvik / Just in Time (JIT) Compilation
 Dalvik, ist eine Android-Laufzeitumgebung, welche auf der JIT-Kompilierung basiert.
 JIT-Kompilierung bedeutet Just-In-Time-Kompilierung.
 Da die .dex-Datei den Bytecode enthält, muss sie in Maschinencode übersetzt werden, um ausgeführt werden zu können.
@@ -10,7 +18,7 @@ Dieser Vorgang wird jedes Mal wiederholt, wenn wir die Anwendung öffnen, was di
 
 Seit Android 5.0 (Lollipop) wurde die neue Android Runtime eingeführt: ART.
 
-# ART / Ahead of Time (AOT)
+## ART / Ahead of Time (AOT)
 ART, die neueste Android Runtime, basiert auf der AOT-Kompilierung.
 AOT Kompilierung bedeutet Ahead of Time Kompilierung.
 
