@@ -21,5 +21,7 @@
 ### Ausarbeitung verschiedener Security Themen
 #### [Sandboxing](https://github.com/Smil3MoreGH/Mobile_Security_Projekt/wiki/Sandboxing)
 #### [Rooting](https://github.com/Smil3MoreGH/Mobile_Security_Projekt/wiki/Rooting)
+#### [Secure Enclave](https://github.com/Smil3MoreGH/Mobile_Security_Projekt/wiki/Secure-Enclave)
+#### [Ahead of Time (AOT) vs. Just-in-Time (JIT)](https://github.com/Smil3MoreGH/Mobile_Security_Projekt/wiki/Ahead-of-Time-(AOT)-vs.-Just-in-Time-(JIT)-Compilation)
 
 ### [Quellen](https://github.com/Smil3MoreGH/Mobile_Security_Projekt/wiki/Quellen)
