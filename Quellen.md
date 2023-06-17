@@ -9,3 +9,4 @@
 * https://www.cisin.com/coffee-break/de/technology/how-is-ios-architecture-different-from-android-architecture.html
 * https://www.heise.de/news/Secure-Enclave-im-iPhone-angeblich-unpatchbar-geknackt-4862041.html
 * https://nordvpn.com/blog/ios-vs-android-security/
+* https://support.apple.com/de-de/guide/security/sec59b0b31ff/web
