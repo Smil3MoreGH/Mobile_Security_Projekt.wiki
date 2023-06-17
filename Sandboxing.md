@@ -8,9 +8,9 @@ Das Ziel von Sandboxing ist es, zu verhindern, dass bösartige externe Programme
 
 Auch die internen Komponenten des Betriebssystems werden durch den Sandboxing-Mechanismus geschützt. Die von einer Anwendung aufgedeckten Schwachstellen können nicht ausgenutzt werden, um Zugriff auf das äußere System zu erhalten.
 
-Die Android-Plattform nutzt das benutzerbasierte Schutzmodell von Linux, um App-Ressourcen zu isolieren und sowohl Apps voneinander als auch das System vor schädlichen Apps zu schützen. Jede Android-Anwendung erhält eine eindeutige Benutzer-ID (UID) und wird in einem eigenen Prozess ausgeführt.
+Die Android-Plattform nutzt das benutzerbasierte Schutzmodell von Linux, um App-Ressourcen zu isolieren und sowohl Apps voneinander als auch das System vor schädlichen Apps zu schützen. Jede Android-Anwendung erhält eine eindeutige **Benutzer-ID (UID)** und wird in einem eigenen Prozess ausgeführt.
 
-Durch die Verwendung der UID wird auf Kernel-Ebene eine Anwendungs-Sandbox eingerichtet, die die Sicherheit zwischen Apps und dem System durch Standard-Linux-Einrichtungen wie Benutzer- und Gruppen-IDs erzwingt. Apps haben standardmäßig eingeschränkten Zugriff auf das Betriebssystem und können nicht miteinander interagieren, es sei denn, sie besitzen die entsprechenden Standardbenutzerrechte.
+Durch die Verwendung der **UID** wird auf Kernel-Ebene eine Anwendungs-Sandbox eingerichtet, die die Sicherheit zwischen Apps und dem System durch Standard-Linux-Einrichtungen wie Benutzer- und Gruppen-IDs erzwingt. Apps haben standardmäßig eingeschränkten Zugriff auf das Betriebssystem und können nicht miteinander interagieren, es sei denn, sie besitzen die entsprechenden Standardbenutzerrechte.
 
 Die Anwendungs-Sandbox basiert auf der jahrzehntelangen Praxis der Benutzertrennung von Prozessen und Dateiberechtigungen im UNIX-Stil. Dieses einfache und überprüfbare Sicherheitsmodell gilt sowohl für nativen Code als auch für Betriebssystemanwendungen. Die gesamte Software oberhalb des Kernels, einschließlich Betriebssystembibliotheken, Anwendungsframework, Anwendungslaufzeit und alle Anwendungen, wird in der Anwendungs-Sandbox ausgeführt.
 
