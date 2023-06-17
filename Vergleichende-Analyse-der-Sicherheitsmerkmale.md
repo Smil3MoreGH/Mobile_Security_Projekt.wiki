@@ -1,1 +1,0 @@
-Vergleichende Analyse der Sicherheitsmerkmale
