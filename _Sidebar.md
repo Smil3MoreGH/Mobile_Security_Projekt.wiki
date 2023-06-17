@@ -18,5 +18,5 @@
 - [2. Media Layer]()
 - [3. Core Service Layer]()
 - [4. Core OS Layer]()
-### Vergleichende Analyse der Sicherheitsmerkmale
-#### [Vergleich]()
+### Ausarbeitung verschiedener Security Themen
+#### [Thema1]()
