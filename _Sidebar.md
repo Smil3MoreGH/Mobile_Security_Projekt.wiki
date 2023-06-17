@@ -15,9 +15,9 @@
 ### iOS Sicherheitsarchitektur
 #### [iOS Sicherheitsarchitektur]()
 #### [4-Schichten Modell]()
-- [Cocoa touch (Application) Layer]()
-- [Media Layer]()
-- [Core Service Layer]()
-- [Core OS Layer]()
+- [1. Cocoa touch (Application) Layer]()
+- [2. Media Layer]()
+- [3. Core Service Layer]()
+- [4. Core OS Layer]()
 ### Vergleichende Analyse der Sicherheitsmerkmale
 #### [Vergleich]()
