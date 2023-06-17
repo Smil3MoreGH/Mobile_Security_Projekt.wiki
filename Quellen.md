@@ -6,3 +6,6 @@
 * https://www.youtube.com/watch?v=SMrB97JuIoM
 * https://developer.android.com/guide/platform
 * https://medium.com/@boshng95/android-security-overview-7386022ad55d
+* https://www.cisin.com/coffee-break/de/technology/how-is-ios-architecture-different-from-android-architecture.html
+* https://www.heise.de/news/Secure-Enclave-im-iPhone-angeblich-unpatchbar-geknackt-4862041.html
+* https://nordvpn.com/blog/ios-vs-android-security/
