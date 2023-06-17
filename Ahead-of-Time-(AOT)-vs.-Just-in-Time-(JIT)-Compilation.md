@@ -1,8 +1,8 @@
 # Sicherheits Aspekt?
 
-Die AOT-Kompilierung (Ahead-of-Time) gilt als sicherer, da sie den Quellcode während des Erstellungsprozesses in Maschinencode umwandelt und die Just-in-Time-Kompilierung (JIT) zur Laufzeit überflüssig macht.
-Dies verringert die Angriffsfläche, da die dynamische Codegenerierung entfällt, was es Angreifern erschwert, Schwachstellen auszunutzen oder bösartigen Code einzuschleusen.
-Darüber hinaus ermöglicht die AOT-Kompilierung eine gründlichere statische Analyse und Optimierung, so dass Sicherheitsprobleme frühzeitig erkannt und verhindert werden können. Der kompilierte Code ist auch weniger anfällig für Reverse Engineering, was einen zusätzlichen Schutz für sensible Algorithmen oder geistiges Eigentum darstellt.
+* Die AOT-Kompilierung (Ahead-of-Time) gilt als sicherer, da sie den Quellcode während des Erstellungsprozesses in Maschinencode umwandelt und die Just-in-Time-Kompilierung (JIT) zur Laufzeit überflüssig macht.
+* Dies verringert die Angriffsfläche, da die dynamische Codegenerierung entfällt, was es Angreifern erschwert, Schwachstellen auszunutzen oder bösartigen Code einzuschleusen.
+* Darüber hinaus ermöglicht die AOT-Kompilierung eine gründlichere statische Analyse und Optimierung, so dass Sicherheitsprobleme frühzeitig erkannt und verhindert werden können. Der kompilierte Code ist auch weniger anfällig für Reverse Engineering, was einen zusätzlichen Schutz für sensible Algorithmen oder geistiges Eigentum darstellt.
 
 # Hier eine kleine Erklärung zu JIT / AOT:
 
