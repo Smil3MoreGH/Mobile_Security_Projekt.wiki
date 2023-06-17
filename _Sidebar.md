@@ -24,7 +24,7 @@
 - [Algorithmus zur Berechnung der Herzfrequenz]()
 #### [Bausteinsicht]()
 #### [Detaillierte Abläufe]()
-### Design
+### Ende
 #### [Benutzerschnittstellendesign]()
 #### [Visuelles Design]()
 - [Video Funktionstest]()
