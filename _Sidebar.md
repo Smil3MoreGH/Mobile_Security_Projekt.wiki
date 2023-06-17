@@ -1,7 +1,6 @@
 # Inhaltsverzeichnis:
 ### Home
 #### [Home](https://github.com/Smil3MoreGH/Mobile_Security_Projekt/wiki)
-#### [Projektvision]()
 #### [Einleitung](https://github.com/Smil3MoreGH/Mobile_Security_Projekt/wiki/Einleitung)
 ### Android Sicherheitsarchitektur
 #### [Android-Sicherheitsarchitektur](https://github.com/Smil3MoreGH/Mobile_Security_Projekt/wiki/Android-Sicherheitsarchitektur)
