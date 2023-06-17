@@ -13,3 +13,5 @@ Das erlaubnisbasierte Sicherheitsmodell von Android wird durch das Java API Fram
 ## Sichere Kommunikation zwischen Prozessen (IPC)
 
 Das Java API Framework enthält Mechanismen für die sichere Interprozesskommunikation (IPC) zwischen Anwendungen. Das IT-Personal sollte die Verwendung sicherer IPC-Methoden, wie z. B. Content Provider oder Intents, fördern und die Entwickler ermutigen, geeignete Zugriffskontrollen zu implementieren, um unbefugten Zugriff oder Datenverluste zwischen Anwendungen zu verhindern.
+
+![image](https://github.com/Smil3MoreGH/Mobile_Security_Projekt/assets/73059580/00fcb5d4-da10-47c2-a302-2f6f454ddfd8)
