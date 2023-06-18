@@ -10,3 +10,6 @@
 * https://www.heise.de/news/Secure-Enclave-im-iPhone-angeblich-unpatchbar-geknackt-4862041.html
 * https://nordvpn.com/blog/ios-vs-android-security/
 * https://support.apple.com/de-de/guide/security/sec59b0b31ff/web
+* https://developer.arm.com/documentation/ddi0406/b/System-Level-Architecture/Virtual-Memory-System-Architecture--VMSA-/Memory-access-control/The-Execute-Never--XN--attribute-and-instruction-prefetching
+* https://www.researchgate.net/figure/Trusted-Execution-Environment-TEE-definition-In-order-to-support-a-TEE-a-device_fig1_297732884
+* https://community.arm.com/arm-community-blogs/b/architectures-and-processors-blog/posts/what-is-execute-only-memory-xom
