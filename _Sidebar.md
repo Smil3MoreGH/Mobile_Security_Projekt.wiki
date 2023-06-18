@@ -23,5 +23,6 @@
 #### [Rooting](https://github.com/Smil3MoreGH/Mobile_Security_Projekt/wiki/Rooting)
 #### [Secure Enclave](https://github.com/Smil3MoreGH/Mobile_Security_Projekt/wiki/Secure-Enclave)
 #### [Ahead of Time (AOT) vs. Just-in-Time (JIT)](https://github.com/Smil3MoreGH/Mobile_Security_Projekt/wiki/Ahead-of-Time-(AOT)-vs.-Just-in-Time-(JIT)-Compilation)
+#### [Trusted Execution Environment (TEE)](https://github.com/Smil3MoreGH/Mobile_Security_Projekt/wiki/Trusted-Execution-Environment-(TEE))
 
 ### [Quellen](https://github.com/Smil3MoreGH/Mobile_Security_Projekt/wiki/Quellen)
